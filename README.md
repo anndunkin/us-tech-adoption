@@ -133,7 +133,7 @@ All data represents **percentage of U.S. households** (or U.S. adults, where not
 
 ## Tech Stack
 
-- **D3.js v7** — scales, axes, line generation, mouse interaction
+- **D3.js v7** (7.9.2, pinned with an integrity hash) — scales, axes, line generation, mouse interaction
 - **DM Sans + DM Mono** (Google Fonts) — typography
 - Vanilla HTML/CSS/JS — single file, no bundler, no framework
 
